@@ -38,4 +38,4 @@ Still working in the Git Bash this is a 3 stage process of
 
 The push command require you to enter your username / password
 
-You have now synchronised your local folder with the GitHub. Changes to text file can be made locally (then re-uploaded (add, commit & push) **OR** made in GitHub afterwhich you local project can be updated with a git pull command.
+You have now synchronised your local folder with the GitHub : Changes to text file can be made locally then re-uploaded (add, commit & push) **OR** made in GitHub afterwhich your local project can be updated with a **git pull** command.
