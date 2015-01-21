@@ -12,4 +12,5 @@ Create a new repo by clicking on the down arrow next to you user name near the u
 
 ![new repo](https://github.com/richardbat/evaluationOnly/blob/master/gitNewRepo.JPG)
 
-In the resulting screen give the repo a meaningful name and description. Don't check the "create readme" box
+On the resulting screen give the repo a meaningful name and description. Don't check the "create readme" box
+![](https://github.com/richardbat/evaluationOnly/blob/master/gitNewRepo_detail1.JPG)
