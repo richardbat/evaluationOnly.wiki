@@ -8,11 +8,11 @@ This creates a hidden file within the folder that defines the folder as a [local
 ## Create the repo on the AMRC github
 Working in your web browser logon to [the AMRC GitHub](http://www.amrcgithub.com/) using your regular username/password.
 
-Create a new repo by clicking on the down arrow next to you user name near the upper right of the screen
+Create a new repo  by clicking on the down arrow next to you user name near the upper right of the screen.
 
 ![new repo](https://github.com/richardbat/evaluationOnly/blob/master/gitNewRepo.JPG)
 
-On the resulting screen give the repo a meaningful name and description. Don't check the "create readme" box
+On the resulting screen give the repo a meaningful name (say myProj) and description. Don't check the "create readme" box
 ![](https://github.com/richardbat/evaluationOnly/blob/master/gitNewRepo_detail1.JPG)
 
 
@@ -21,3 +21,10 @@ Working back now in the bit bash window enter the command
 
 git remote add origin https://amrcgithub.com/_username_/_myproject.git_
 in order to associate your local (git enabled) folder with te repo on the AMRC GitHub 
+
+## uploading files 
+This is a 3 stage process of
+   1. add
+   2. commit
+   3. push
+
