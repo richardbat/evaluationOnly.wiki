@@ -18,4 +18,6 @@ On the resulting screen give the repo a meaningful name and description. Don't c
 
 ##link the local repo to the GitHub Repo
 Working back now in the bit bash window enter the command
+
 git remote add origin https://amrcgithub.com/_username_/_myproject.git_
+in order to associate your local (git enabled) folder with te repo on the AMRC GitHub 
