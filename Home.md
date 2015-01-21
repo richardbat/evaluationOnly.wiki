@@ -1,6 +1,8 @@
 Welcome to the evaluationOnly wiki!
 
-What's it all about - well the clue is in the name.   The repo is just for evaluating Github and getting to grips with some of the commands   [pears](https://github.com/richardbat/evaluationOnly/wiki/Getting-started)
+What's it all about - well the clue is in the name.   The repo is just for evaluating Github and getting to grips with some of the commands   
+
+Here's a [link](https://github.com/richardbat/evaluationOnly/wiki/Getting-started) to a getting started page
 
 is this code
 `and this`
