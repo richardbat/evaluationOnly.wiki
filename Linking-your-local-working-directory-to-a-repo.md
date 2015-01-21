@@ -7,3 +7,4 @@ This creates a hidden file within the folder that defines the folder as a [local
 
 ## Create the repo on the AMRC github
 logon to [the AMRC GitHub](http://www.amrcgithub.com/) using your regular username/password.
+![new repo](https://github.com/richardbat/evaluationOnly/blob/master/gitNewRepo.JPG)
