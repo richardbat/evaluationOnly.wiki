@@ -6,9 +6,9 @@ Navigate to a folder and Right Mouse Button > Git Bash
 This creates a hidden file within the folder that defines the folder as a [local] git repository. 
 
 ## Create the repo on the AMRC github
-logon to [the AMRC GitHub](http://www.amrcgithub.com/) using your regular username/password.
+Working in your web browser logon to [the AMRC GitHub](http://www.amrcgithub.com/) using your regular username/password.
 
 Create a new repo by clicking on the down arrow next to you user name near the upper right of the screen (
 ![new repo](https://github.com/richardbat/evaluationOnly/blob/master/gitNewRepo.JPG)
 
-In the resulting screen give the repo a meaningful name 
+In the resulting screen give the repo a meaningful name and description. Don't check the "create readme" box
