@@ -1,6 +1,6 @@
 # A bit about GitHub
 
-The primary purpose for using github is to provide a method for revision (version) control of software / firmware, however it can be used for sharing/managing other text files. There's also the bonus that an issue tracker is also available as well as a Wiki.
+The primary purpose for using github is to provide a method for revision (version) control of software / firmware, however it can be used for sharing/managing other files. There's also the bonus that an issue tracker is also available as well as a Wiki.
 
 ## How will we organise data into repos (repositories)?
 A repo is a GutHub repository. 
