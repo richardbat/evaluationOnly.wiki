@@ -14,3 +14,8 @@ Create a new repo by clicking on the down arrow next to you user name near the u
 
 On the resulting screen give the repo a meaningful name and description. Don't check the "create readme" box
 ![](https://github.com/richardbat/evaluationOnly/blob/master/gitNewRepo_detail1.JPG)
+
+
+##link the local repo to the GitHub Repo
+Working back now in the bit bash window enter the command
+git remote add origin https://amrcgithub.com/_username_/_myproject.git_
