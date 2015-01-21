@@ -22,7 +22,7 @@ Working back now in the bit bash window enter the command
 `git remote add origin https://amrcgithub.com/_username_/_myproject.git_`
 in order to associate your local (git enabled) folder with the repo on the AMRC GitHub 
 
-## uploading files 
+## Uploading files 
 Still working in the Git Bash this is a 3 stage process of
 
 **git add** : specify 1 or more files to upload (sub folders will be loaded)
@@ -35,3 +35,7 @@ Still working in the Git Bash this is a 3 stage process of
       git add blockDiagram.ppt
       git commit -m "First draft of SoW and block diagram"
       git push -u origin master
+
+The push command require you to enter your username / password
+
+You have now synchronised your local folder with the GitHub. Changes to text file can be made locally (then re-uploaded (add, commit & push) **OR** made in GitHub afterwhich you local project can be updated with a git pull command.
