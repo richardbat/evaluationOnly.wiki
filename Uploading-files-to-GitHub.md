@@ -27,7 +27,7 @@ Still working in the Git Bash this is a 3 stage process of
 
 **git add** : specify 1 or more files to upload (sub folders will be loaded)
 
-**git commit** -m "your message here" : specifies a message tp associate with each new/modified file
+**git commit** -m "your message here" : specifies a message to associate with each new/modified file
 
 **git push** origin master : transfers the files to the master branch of the repo [this command require username and password]
 
