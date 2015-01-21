@@ -24,8 +24,14 @@ in order to associate your local (git enabled) folder with the repo on the AMRC 
 
 ## uploading files 
 Still working in the Git Bash this is a 3 stage process of
-   1. add       e.g   git add SoW_draft.doc
-                      git add blockDiagram.pdf
-   2. commit    e.g   git  commit -m "First draft of SoW and block diagram"
-   3. push      e.g.  git push -u origin master [this command require username and password]
+git add : specify 1 or more files to upload (sub folders will be loaded)
+
+git commit -m "your message here" : specifies a message tp associate with each new/modified file
+
+git push origin master : transfers the files to the master branch of the repo [this command require username and password]
+example
+    git add sow_draft.doc
+    git add blockDiagram.ppt
+    git commit -m "First draft of SoW and block diagram"
+    git push -u origin master 
 
