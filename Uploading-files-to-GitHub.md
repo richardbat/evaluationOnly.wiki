@@ -29,10 +29,8 @@ git add : specify 1 or more files to upload (sub folders will be loaded)
 git commit -m "your message here" : specifies a message tp associate with each new/modified file
 
 git push origin master : transfers the files to the master branch of the repo [this command require username and password]
-example
-`
-    git add sow_draft.doc
-    git add blockDiagram.ppt
-    git commit -m "First draft of SoW and block diagram"
-    git push -u origin master
-`
+
+      git add sow_draft.doc
+      git add blockDiagram.ppt
+      git commit -m "First draft of SoW and block diagram"
+      git push -u origin master
