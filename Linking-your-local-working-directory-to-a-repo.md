@@ -24,7 +24,8 @@ in order to associate your local (git enabled) folder with te repo on the AMRC G
 
 ## uploading files 
 This is a 3 stage process of
-   1. add
-   2. commit
-   3. push
+   1. add       e.g   git add SoW_draft.doc
+                      git add blockDiagram.pdf
+   2. commit    e.g   git  commit -m "First draft of SoW and block diagram"
+   3. push      e.g.  git push -u origin master [this command require username and password]
 
