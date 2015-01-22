@@ -1,5 +1,5 @@
 ## Prerequsites
-Install the github client from ...enter link
+Install the github client from [from here](http://git-scm.com/download/win)
 
 ## Initialise a folder
 Navigate to a folder and Right Mouse Button > Git Bash
