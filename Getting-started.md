@@ -9,3 +9,4 @@ Each project (ASxxx, ADGxxx, ABGxxx) will have a separate repo.  Other data we m
 ## How is it set up at the AMRC
 With the support from IT we have installed a trial version of Github on an AMRC server. The path is //removed URL //.  To login use your regular me1xxx username / password. From here you can create a repo which is either public (to the AMRC) or private (to yourself + any other users you have invited)
  
+GoTo Next page
